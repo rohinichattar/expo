@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-primary: #433f89;
+        --color-secondary: #ff6100;
+      }
+      body {
+        @apply bg-white text-[#433f89];
+      }
+
+      .primarySection {
+        @apply bg-[#fff7fc];
+      }
+
+      .primaryButton {
+        @apply bg-secondary text-white font-bold rounded-4xl px-4 py-2 hover:cursor-pointer hover:shadow-lg;
+      }
+      
+    </style>
+</head>
+
+<body>
+    <header class="primarySection h-screen">
+        <nav class="h-[10vh] flex justify-between px-16">
+            <div class="flex justify-center items-center">
+                <a href="#">
+                    <img src="https://preview.colorlib.com/theme/expo/assets/img/logo/logo.png.webp" alt="" />
+                </a>
+            </div>
+            <div class="flex gap-12 items-center">
+                <ul class="flex justify-center items-center gap-8 font-bold">
+                    <li
+                        class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-12 hover:decoration-2 duration-300 ease-in-out">
+                        Home
+                    </li>
+                    <li
+                        class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-12 hover:decoration-2 duration-300 ease-in-out">
+                        About
+                    </li>
+                    <li
+                        class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-12 hover:decoration-2 duration-300 ease-in-out">
+                        Services
+                    </li>
+                    <li
+                        class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-12 hover:decoration-2 duration-300 ease-in-out">
+                        Blog
+                    </li>
+                    <li
+                        class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-12 hover:decoration-2 duration-300 ease-in-out">
+                        Contact
+                    </li>
+                </ul>
+                <button class="primaryButton h-12 w-50">
+                    <i class="fa-solid fa-phone"></i> +10 (78) 678 595
+                </button>
+            </div>
+        </nav>
+        <section
+            class="px-16 h-[90vh] bg-[url('https://preview.colorlib.com/theme/expo/assets/img/hero/hero-img.png.webp')] bg-no-repeat bg-size-[750px_550px] bg-right-bottom flex justify-start items-center gap-12">
+            <div class="flex flex-col justify-start gap-10">
+                <h1 class="text-6xl/20 font-bold w-140">
+                    Build Audience and grow your brand
+                </h1>
+                <p class="font-normal text-lg w-110">
+                    Content marketing is nothing but offering users value. It is not
+                    just about traffic minion customers.
+                </p>
+                <button class="primaryButton w-50 ">Explore Us</button>
+            </div>
+        </section>
+    </header>
+
+    <!-- section2 -->
+    <section class="mt-30 px-16">
+        <div class="w-full text-center bg-">
+            <p class="text-3xl font-semibold">
+                Trusted by over 3,000 world&apos;s leading companies
+            </p>
+            <p class="text-lg w-173 mx-auto mt-5">
+                Content marketing is nothing but offering users value. It is not just
+                about traffic minion consectetur adipiscing elitd do eiusmod tempor
+                incididun.
+            </p>
+        </div>
+
+        <section class="mt-10 ">
+            <div class="owl-carousel gap-10">
+                <div><img class="h-[45px] w-[10px]"
+                        src="https://preview.colorlib.com/theme/expo/assets/img/gallery/brand3.png.webp" alt=""></div>
+                <div><img class="h-[45px] w-[10px]"
+                        src="https://preview.colorlib.com/theme/expo/assets/img/gallery/brand4.png.webp" alt=""></div>
+                <div><img class="h-[45px] w-[10px]"
+                        src="https://preview.colorlib.com/theme/expo/assets/img/gallery/brand5.png.webp" alt=""></div>
+                <div><img class="h-[45px] w-[10px]"
+                        src="https://preview.colorlib.com/theme/expo/assets/img/gallery/brand6.png.webp" alt=""></div>
+                <div><img class="h-[45px] w-[10px]"
+                        src="https://preview.colorlib.com/theme/expo/assets/img/gallery/brand4.png.webp" alt=""></div>
+                <div><img class="h-[45px] w-[10px]"
+                        src="https://preview.colorlib.com/theme/expo/assets/img/gallery/brand1.png.webp" alt=""></div>
+            </div>
+        </section>
+    </section>
+
+
+    <!-- section3 -->
+    <section
+        class="px-16 h-[90vh] bg-[url('https://preview.colorlib.com/theme/expo/assets/img/gallery/about.png.webp')] bg-no-repeat bg-size-[550px_400px] bg-left-bottom flex justify-start items-center gap-12 m-15">
+        <div class="flex flex-col justify-end gap-10 pl-140">
+            <h1 class="text-5xl/20 leading-15 font-bold w-120 pt-15">
+                We take a steps to build a successful business
+            </h1>
+            <p class="font-normal text-lg w-110">
+                Content marketing is nothing but offering users value. It is not just about traffic minion consectetur
+                adipiscing elitd do eiusmod tempor incididun.
+            </p>
+            <button class="primaryButton w-50 ">Explore Us</button>
+        </div>
+    </section>
+
+
+    <!-- section4 -->
+    <section class=" px-16 bg-orange-50 ">
+        <div class="w-full text-center  "><br>
+            <p class="text-5xl font-semibold">
+                How we can help?
+            </p>
+            <p class="text-lg w-173 mx-auto mt-5">
+                Content marketing is nothing but offering users value. It is not just about traffic minion consectetur
+                adipiscing elitd do eiusmod tempor incididun.
+            </p>
+    </section>
+
+
+    <!-- section5 -->
+    <div class="grid grid-flow-col grid-rows-2 ps-20 pt-10 h-130  bg-orange-50 ">
+        <div class="shadow-lg h-45 w-130 pt-1 bg-stone-50 mt-10">
+            <div
+                class="bg-[url(https://preview.colorlib.com/theme/expo/assets/img/icon/check.svg)] h-25 w-25 m-7 bg-no-repeat">
+                <section class="mt-5 px-5">
+
+                    <div class="w-full text-left">
+                        <p class="text-2xl font-semibold w-60 m-7">
+                            Digital marketing
+                        </p>
+                        <p class="text-sm w-95 mx-auto mt-5 ml-7 ">
+                            The words you use in your written communications speak volumes. Dozens of organisations
+                            already
+                            reap the benefits of having an experienced.
+                        </p>
+                </section>
+            </div>
+        </div>
+        <div class="shadow-lg h-45 w-130 pt-1 bg-stone-50">
+            <div
+                class="bg-[url(https://preview.colorlib.com/theme/expo/assets/img/icon/check.svg)] h-25 w-25 m-7 bg-no-repeat">
+                <section class="mt-5 px-5">
+
+                    <div class="w-full text-left">
+                        <p class="text-2xl font-semibold w-70 m-7">
+                            Social media marketing
+                        </p>
+                        <p class="text-sm w-95 mx-auto mt-5 ml-7">
+                            The words you use in your written communications speak volumes. Dozens of organisations
+                            already reap the benefits of having an experienced.
+                        </p>
+                </section>
+            </div>
+        </div>
+        <div class="shadow-lg h-45 w-130 pt-1 bg-stone-50 mt-10 mr-20">
+            <div
+                class="bg-[url(https://preview.colorlib.com/theme/expo/assets/img/icon/check.svg)] h-25 w-25 m-7 bg-no-repeat">
+                <section class="mt-5 px-5">
+
+                    <div class="w-full text-left">
+                        <p class="text-2xl font-semibold w-60 m-7">
+                            Content create
+                        </p>
+                        <p class="text-sm w-95 mx-auto mt-5 ml-7">
+                            The words you use in your written communications speak volumes. Dozens of organisations
+                            already reap the benefits of having an experienced.
+                        </p>
+                </section>
+            </div>
+        </div>
+        <div class="shadow-lg h-45 w-130 pt-1 bg-stone-50">
+            <div
+                class="bg-[url(https://preview.colorlib.com/theme/expo/assets/img/icon/check.svg)] h-25 w-25 m-7 bg-no-repeat">
+                <section class="mt-5 px-5">
+                    <div class="w-full text-left">
+                        <p class="text-2xl font-semibold w-60 m-7">
+                            Web design
+                        </p>
+                        <p class="text-sm w-95 mx-auto mt-5 ml-7">
+                            The words you use in your written communications speak volumes. Dozens of organisations
+                            already reap the benefits of having an experienced.
+                        </p>
+                </section>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- section6 -->
+    <section
+        class="px-16 h-[90vh] bg-[url('https://preview.colorlib.com/theme/expo/assets/img/gallery/about2.png.webp')] bg-no-repeat bg-size-[550px_400px] bg-right-bottom flex justify-start items-center gap-12">
+        <div class="flex flex-col justify-start gap-10">
+            <h1 class="text-5xl/20 leading-15 font-bold w-140 pt-15">
+                We are here to help you for better solutions
+            </h1>
+            <p class="font-normal text-lg w-110">
+                Content marketing is nothing but offering users value. It is not just about traffic minion consectetur
+                adipiscing elitd do eiusmod tempor incididun.
+            </p>
+            <button class="primaryButton w-50 ">Explore Us</button>
+        </div>
+    </section>
+    </div>
+    <!-- section7 -->
+    <section class="mt-30 px-16">
+        <div class="w-full text-center">
+            <p class="text-5xl font-semibold">
+                Affordable pricing plan
+            </p>
+            <p class="text-lg w-173 mx-auto mt-5">
+                Content marketing is nothing but offering users value. It is not just about traffic minion consectetur
+                adipiscing elitd do eiusmod tempor incididun.
+            </p>
+    </section>
+
+    <!-- section8 -->
+    <div class="grid grid-cols-3 gap-4 ps-20 pt-10">
+        <div
+            class="hover:shadow-lg shadow-orange-200/100 hover:decoration-1 duration-400 ease-in-out h-130 w-90 pt-1 bg-orange-50 hover:bg-stone-50  items-center ">
+            <section class="mt-5 px-5">
+                <button class="border rounded-full text-base  font-bold w-30 h-8 ms-25 mb-8 text-stone-600">Basic
+                    Plan</button>
+                <div class="w-full  text-center ">
+                    <p class="text-5xl font-bold w-100% text-orange-500 ">
+                        <sup class="align-super text-xs leading-none ">$</sup>700
+                    </p><br>
+                    <p class="text-base w-60 mx-auto ">
+                        Content marketing is nothing but offering users value.
+                    </p><br>
+                    <hr class="border-t border-gray-300" /><br>
+                    <p class="text-base w-40 mx-auto leading-9 font-normal text-gray-500 ">
+                        Increase traffic 50% Social Media Marketing
+                        10 Free Optimization 24/7 support
+                    </p><br>
+                    <button class="primaryButton w-50 ">Get Started Now</button>
+            </section>
+        </div>
+        <div
+            class="hover:shadow-lg shadow-orange-200/100 hover:decoration-1 duration-400 ease-in-out h-130 w-90 pt-1 bg-orange-50 hover:bg-stone-50  items-center ">
+            <section class="mt-5 px-5">
+                <button class="border rounded-full text-base  font-bold w-30 h-8 ms-25 mb-8 text-stone-600">Basic
+                    Plan</button>
+                <div class="w-full  text-center ">
+                    <p class="text-5xl font-bold w-100% text-orange-500 ">
+                        <sup class="align-super text-xs leading-none ">$</sup>700
+                    </p><br>
+                    <p class="text-base w-60 mx-auto ">
+                        Content marketing is nothing but offering users value.
+                    </p><br>
+                    <hr class="border-t border-gray-300" /><br>
+                    <p class="text-base w-40 mx-auto leading-9 font-normal text-gray-500 ">
+                        Increase traffic 50% Social Media Marketing
+                        10 Free Optimization 24/7 support
+                    </p><br>
+                    <button class="primaryButton w-50 ">Get Started Now</button>
+            </section>
+        </div>
+        <div
+            class="hover:shadow-lg shadow-orange-200/100 hover:decoration-1 duration-400 ease-in-out h-130 w-90 pt-1 bg-orange-50 hover:bg-stone-50  items-center ">
+            <section class="mt-5 px-5">
+                <button class="border rounded-full text-base  font-bold w-30 h-8 ms-25 mb-8 text-stone-600">Basic
+                    Plan</button>
+                <div class="w-full  text-center ">
+                    <p class="text-5xl font-bold w-100% text-orange-500 ">
+                        <sup class="align-super text-xs leading-none ">$</sup>700
+                    </p><br>
+                    <p class="text-base w-60 mx-auto ">
+                        Content marketing is nothing but offering users value.
+                    </p><br>
+                    <hr class="border-t border-gray-300" /><br>
+                    <p class="text-base w-40 mx-auto leading-9 font-normal text-gray-500 ">
+                        Increase traffic 50% Social Media Marketing
+                        10 Free Optimization 24/7 support
+                    </p><br>
+                    <button class="primaryButton w-50 ">Get Started Now</button>
+            </section>
+        </div>
+    </div>
+
+    <!-- section9 -->
+    <div class="grid grid-cols-1 gap-4 w-100% h-50 mt-15 bg-violet-800">
+        <div class="grid grid-cols-2">
+            <div class="flex flex-col justify-start">
+                <h1 class="text-stone-50 text-4xl/20 font-bold w-140 ml-10 mt-5 ">
+                    Let's talk about your project
+                </h1>
+                <p class="text-stone-50 font-normal text-lg w-150 ml-10 ">
+                    Content marketing is nothing but offering users value. It is not just about traffic minion
+                    consectetur adipiscing elitd do eiusmod tempor incididun.
+                </p>
+
+            </div>
+            <button
+                class="border rounded-full text-base  font-bold w-40 h-12 text-stone-50 mt-20 hover:bg-orange-600 hover:decoration-1 duration-600 ease-in-out  ml-60">Start
+                Talking</button>
+
+        </div>
+
+    </div>
+
+    <!-- section9 -->
+    <div class="grid grid-cols-4 -gap-4 pt-15 ml-10 w-290">
+        <div class="...">
+            <img src="https://preview.colorlib.com/theme/expo/assets/img/logo/logo.png.webp" alt="" /><br>
+            <p class="font-base w-90 text-lg text-violet-400">
+                Land behold it created good saw after she'd Our set living. Signs midst dominion creepeth morning
+                laboris nisi ufsit aliquip.
+            </p>
+            <i
+                class="fa fa-twitter text-secondary  text-1xl pt-5 w-8 transition fast-350 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110"></i>
+            <i
+                class="fa fa-facebook text-secondary  text-1xl pt-5  w-8 transition fast-350 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110"></i>
+            <i
+                class="fa fa-linkedin text-secondary  text-1xl pt-5 w-8 transition fast-350 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110"></i>
+            <i
+                class="fa fa-pinterest text-secondary  text-1xl pt-5 w-8 transition fast-350 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110"></i>
+        </div>
+        <div class="...">
+            <h1 class="text-1xl/16 font-bold w-80 ml-30  ">
+                Navigation
+            </h1><br>
+            <ul class="font-normal ml-10 leading-8 text-violet-400 ml-30">
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Home
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    About
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Services
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Blog
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Contact
+                </li>
+            </ul>
+        </div>
+        <div class="...">
+            <h1 class="text-1xl/16 font-bold w-80 ml-20 ">
+                Services
+            </h1><br>
+            <ul class="font-normal ml-20 leading-8  text-violet-400">
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Blackforest
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Bodhubon
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Rongdhonu
+                </li>
+                <li
+                    class="hover:text-secondary hover:cursor-pointer hover:underline hover:underline-offset-2 hover:decoration-1 duration-300 ease-in-out">
+                    Meghrong
+                </li>
+
+            </ul>
+        </div>
+        <div class="...">
+            <h1 class="text-1xl/16 font-bold  ml-10 ">
+                Contact Us
+            </h1><br>
+            <ul class="font-normal ml-10 leading-8 w-60 text-1xl">
+                <li class="text-violet-400">
+                    76/A, Green Lane, Dhanmondi, NYC
+                </li>
+                <li class="text-secondary font-normal text-2xl/16 ">
+                    +10 (78) 738-9083
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- section10 -->
+    <div class="flex flex-col justify-center mt-15 w-full text-center">
+        <p class="text-primary font-normal text-sm  ml-10 mb-8 ">
+            Copyright ©2025 All rights reserved | This template is made with<i
+                class="fa fa-heart text-secondary  text-1xl pt-5 w-8"></i>by <a href="https://colorlib.com/"
+                class="text-orange-600"> Colorlib </a>
+
+
+
+        </p>
+
+    </div>
+
+    </div>
+
+    </div>
+
+
+    <script src="https://kit.fontawesome.com/5b93c455d1.js" crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function () {
+            $(".owl-carousel").owlCarousel({
+                loop: true,
+                margin: 30,
+                autoplay: true,
+                autoplayTimeout: 1000,
+                responsive: {
+                    0: { items: 2 },
+                    600: { items: 3 },
+                    1000: { items: 5 },
+                },
+            });
+        });
+    </script>
+</body>
+
+</html>
